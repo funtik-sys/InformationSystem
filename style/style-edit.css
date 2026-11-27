@@ -1,0 +1,270 @@
+:root{
+  --dark: #000;
+  --gray: #696969;
+  --yeallow: #EBE126;
+  --dark_yeallow: #B1A914;
+  --w: #fff;
+  --red: #e62828;
+  --dark_red: #aa1212;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a{
+  text-decoration: none;
+}
+
+ul{
+  list-style: none;
+}
+
+.header__nav{
+  display: flex;
+  justify-content: space-between;
+}
+
+h1{
+  font-family: "Russo One", sans-serif;
+  font-size: 36px;
+  color: var(--w);
+}
+
+h1 span{
+  color: var(--yeallow);
+}
+
+h2{
+  font-family: "Russo One", sans-serif;
+  font-size: 24px;
+  color: var(--w);
+  letter-spacing: auto;
+}
+
+.page-link{
+  font-family: "Russo One", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--w);
+}
+
+.page-link.activity{
+  color: var(--yeallow);
+}
+
+header{
+  background: var(--dark);
+  height: 120px;
+}
+
+.header__container{
+  width: 100%;
+  max-width: 1666px;
+  height: 100%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__nav{
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+.main-content {
+  flex: 1 0 auto;
+}
+
+.main__container{
+  width: 100%;
+  max-width: 1666px;
+  height: 850px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-form-container {
+  width: 100%;
+  max-width: 600px;
+  height: 550px;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-heading {
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0 0 28px 0;
+  color: #ffffff;
+}
+
+.project-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.form-row {
+  display: flex;
+  gap: 20px;
+}
+
+.form-label {
+  font-size: 14px;
+  color: #a0a0a0;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #000000;
+  border: none;
+  border-bottom: 1px solid #ffffff;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  padding: 10px 4px;
+  outline: none;
+  border-radius: 0;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-input::placeholder {
+  color: #555555;
+}
+
+.form-input:focus,
+.form-select:focus {
+  border-bottom: 2px solid #ffffff;
+  background-color: #0a0a0a;
+}
+
+.select-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.form-select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 30px;
+  cursor: pointer;
+}
+
+.form-select option {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.select-wrapper::after {
+  content: '▼';
+  font-size: 10px;
+  color: #ffffff;
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.form-input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.controll-btn{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  width: 195px;
+  height: 38px;
+  background: var(--yeallow);
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--dark);
+  transition: background 0.3s easy;
+  border: none;
+}
+
+.controll-btn:hover{
+  background: var(--dark_yeallow);
+}
+
+.controll-btn.back{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 15px;
+  width: 195px;
+  height: 38px;
+  background: var(--red);
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--dark);
+  transition: background 0.3s easy;
+  border: none;
+}
+
+.controll-btn.back:hover{
+  background: var(--dark_red);
+}
+
+footer{
+  width: 100%;
+  height: 120px;
+  background: var(--dark);
+  display: flex;
+  justify-content: space-between;
+  margin-top: 37px;
+  flex-shrink: 0;
+}
+
+.footer__container{
+  width: 100%;
+  max-width: 1666px;
+  margin: auto;
+  font-family: "Inter";
+  font-size: 16px;
+  font-weight: 400;
+  color: var(--w);
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer__container span{
+  color: var(--yeallow);
+}
